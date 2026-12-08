@@ -1,0 +1,24 @@
+/* Identidade visual do CEMPRA (baseada no Figma) */
+:root {
+  --azul-claro: #75d3f0;
+  --azul-medio: #75d3f0;
+  --azul-fundo: #ffffff;
+  --azul-escuro: #222222;
+  --laranja: #ff8000;
+  --laranja-escuro: #d96b00;
+  --verde: #00b84a;
+  --ciano: #e9f8fc;
+  --branco: #ffffff;
+  --texto: #222222;
+  --cinza: #5f686b;
+  --borda: #cdebf4;
+
+  --raio: 20px;
+  --raio-pequeno: 12px;
+  --sombra: 0 14px 40px rgba(28, 55, 46, 0.07);
+  --fonte: 'Manrope', 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --fonte-titulo: 'DM Serif Display', Georgia, serif;
+  --fonte-logo: 'Lilita One', 'Arial Rounded MT Bold', sans-serif;
+  --nav-altura: 68px;
+  --largura-max: 1180px;
+}

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Adote por amor, mude uma vida | CEMPRA</title>
+  <meta name="description" content="CEMPRA - Centro Municipal de Proteção dos Animais de Canela">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Lilita+One&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container">
+      <a class="brand" href="index.html" aria-label="CEMPRA - página inicial"><img src="assets/Logo CEMPRA com Animais e Emblemas Municipais.png" alt=""><span class="brand-name">CEMPRA</span></a>
+      <nav class="nav-desktop" aria-label="Navegação principal"><a href="index.html" aria-current="page">Início</a><a href="animais.html">Animais</a><a href="veterinarios.html">Veterinários</a><a href="sobre.html">Sobre</a><a href="favoritos.html">Favoritos</a></nav>
+    </div>
+  </header>
+
+  <main class="container secao">
+
+    <div id="site-announcement" class="aviso" role="status" hidden></div>
+    <section class="hero" aria-label="Chamada para adoção" data-reveal="fade">
+      <div>
+        <h1>Adote por amor,<br>mude uma vida</h1>
+        <p>Cães, gatos e cavalos acolhidos pelo CEMPRA esperam por um lar responsável.</p>
+      </div>
+      <div class="hero-figura" aria-hidden="true">🐕</div>
+    </section>
+
+    <section class="acoes-principais" aria-label="Acesso rápido">
+      <a class="btn btn-bloco" href="animais.html">🐾 ADOTAR UM PET</a>
+      <a class="btn btn-verde btn-bloco" href="veterinarios.html">ℹ️ VETERINÁRIOS</a>
+      <a class="btn btn-ciano btn-bloco" href="animais.html">🔎 ANIMAIS DISPONÍVEIS</a>
+    </section>
+
+    <section class="secao" data-reveal="slide-up">
+      <h2>O que é o CEMPRA?</h2>
+      <p>O <strong>Centro Municipal de Proteção dos Animais (CEMPRA)</strong> é administrado pelo Departamento de Proteção Animal da SMMAU/DMA/PA e atua na proteção e promoção da saúde dos animais domésticos e silvestres de Canela.</p>
+      <p>Seu trabalho inclui acolhimento, educação para a guarda responsável, campanhas de adoção, ações de esterilização e iniciativas de prevenção e enfrentamento aos maus-tratos.</p>
+      <a class="btn btn-contorno" href="sobre.html">Conheça o CEMPRA</a>
+    </section>
+
+    <section class="secao" id="como-adotar">
+      <h2>Como adotar</h2>
+      <div class="grade">
+        <div class="card card-corpo" data-reveal="slide-up"><h3>1. Escolha</h3><p>Navegue pelo catálogo e favorite os animais que combinam com você.</p></div>
+        <div class="card card-corpo" data-reveal="slide-up"><h3>2. Solicite</h3><p>Envie seu interesse pelo site, com seus dados de contato.</p></div>
+        <div class="card card-corpo" data-reveal="slide-up"><h3>3. Conversa</h3><p>A equipe do CEMPRA analisa a solicitação e entra em contato.</p></div>
+        <div class="card card-corpo" data-reveal="slide-up"><h3>4. Adoção responsável</h3><p>A aprovação final é sempre feita pelo CEMPRA, pensando no bem-estar do animal.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container">
+      <p><strong>CEMPRA</strong><span>Centro Municipal de Proteção dos Animais de Canela<br>Prefeitura Municipal de Canela/RS</span></p>
+      <p><a data-public-phone href="tel:+555432825173">📞 (54) 3282-5173</a><a data-public-email href="mailto:cempra@canela.rs.gov.br">✉️ cempra@canela.rs.gov.br</a><a href="admin/index.html">Área da equipe</a></p>
+    </div>
+  </footer>
+
+  <nav class="nav-mobile" aria-label="Navegação inferior"><a href="index.html" aria-current="page"><span aria-hidden="true">🏠</span>Início</a><a href="animais.html"><span aria-hidden="true">🐾</span>Animais</a><a href="favoritos.html"><span aria-hidden="true">♡</span>Favoritos</a><a href="sobre.html"><span aria-hidden="true">ℹ️</span>Sobre</a></nav>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/supabaseClient.js"></script>
+  <script src="js/animacoes.js"></script>
+  <script src="js/site-settings.js"></script>
+  <script src="js/visitas.js"></script>
+</body>
+</html>

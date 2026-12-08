@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Animais disponíveis | CEMPRA</title>
+  <meta name="description" content="CEMPRA - Centro Municipal de Proteção dos Animais de Canela">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Lilita+One&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body class="pagina-animais">
+  <header class="topbar">
+    <div class="container">
+      <a class="brand" href="index.html" aria-label="CEMPRA - página inicial"><img src="assets/Logo CEMPRA com Animais e Emblemas Municipais.png" alt=""><span class="brand-name">CEMPRA</span></a>
+      <nav class="nav-desktop" aria-label="Navegação principal"><a href="index.html">Início</a><a href="animais.html" aria-current="page">Animais</a><a href="veterinarios.html">Veterinários</a><a href="sobre.html">Sobre</a><a href="favoritos.html">Favoritos</a></nav>
+    </div>
+  </header>
+
+  <main class="container secao">
+
+    <div class="catalogo-intro">
+      <h1>Animais para adoção</h1>
+      <p class="texto-suave">Encontre um novo companheiro entre os animais acolhidos pelo CEMPRA.</p>
+    </div>
+    <div class="filtros">
+      <div id="abas-especie" class="abas-especie" role="tablist" aria-label="Filtrar por espécie"></div>
+      <div class="campo campo-busca search-field">
+        <label class="sr-only" for="busca">Pesquisar animal</label>
+        <span class="search-icon" aria-hidden="true"></span>
+        <input id="busca" type="search" placeholder="Pesquisar por nome ou característica">
+      </div>
+    </div>
+    <div class="grade" id="lista-animais" aria-live="polite" data-reveal="zoom"></div>
+  </main>
+
+  <footer class="rodape">
+    <div class="container">
+      <p><strong>CEMPRA</strong><span>Centro Municipal de Proteção dos Animais de Canela<br>Prefeitura Municipal de Canela/RS</span></p>
+      <p><a data-public-phone href="tel:+555432825173">📞 (54) 3282-5173</a><a data-public-email href="mailto:cempra@canela.rs.gov.br">✉️ cempra@canela.rs.gov.br</a><a href="admin/index.html">Área da equipe</a></p>
+    </div>
+  </footer>
+
+  <nav class="nav-mobile" aria-label="Navegação inferior"><a href="index.html"><span aria-hidden="true">🏠</span>Início</a><a href="animais.html" aria-current="page"><span aria-hidden="true">🐾</span>Animais</a><a href="favoritos.html"><span aria-hidden="true">♡</span>Favoritos</a><a href="sobre.html"><span aria-hidden="true">ℹ️</span>Sobre</a></nav>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/supabaseClient.js"></script>
+  <script src="js/site-settings.js"></script>
+  <script src="js/dados-exemplo.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/catalogo.js"></script>
+  <script src="js/animacoes.js"></script>
+  <script src="js/visitas.js"></script>
+</body>
+</html>

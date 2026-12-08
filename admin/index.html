@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Painel administrativo | CEMPRA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/components.css">
+</head>
+<body class="admin-page">
+  <div class="admin-loading" id="admin-loading" role="status">Verificando acesso ao painel…</div>
+  <div class="admin-layout" id="admin-layout" hidden>
+    <aside class="admin-sidebar">
+      <a class="admin-brand" href="#dashboard" aria-label="CEMPRA, painel administrativo">
+        <img src="../assets/Logo CEMPRA com Animais e Emblemas Municipais.png" alt="">
+        <span><strong>CEMPRA</strong><small>Gestão administrativa</small></span>
+      </a>
+      <nav class="admin-nav" aria-label="Menu administrativo">
+        <span class="admin-nav-label">GESTÃO</span>
+        <a href="#dashboard" data-view="dashboard"><span aria-hidden="true">▦</span>Painel</a>
+        <a href="#animals" data-view="animals"><span aria-hidden="true">🐾</span>Animais</a>
+        <a href="#adoptions" data-view="adoptions"><span aria-hidden="true">♡</span>Adoções</a>
+        <a href="#donations" data-view="donations"><span aria-hidden="true">＋</span>Doações</a>
+        <a href="#veterinarians" data-view="veterinarians"><span aria-hidden="true">✚</span>Veterinários</a>
+        <span class="admin-nav-label">ADMINISTRAÇÃO</span>
+        <a href="#users" data-view="users"><span aria-hidden="true">♙</span>Usuários</a>
+        <a href="#reports" data-view="reports"><span aria-hidden="true">▤</span>Relatórios</a>
+        <a href="#settings" data-view="settings"><span aria-hidden="true">⚙</span>Configurações</a>
+      </nav>
+      <a class="admin-back-link" href="../index.html"><span aria-hidden="true">↗</span> Ver site público</a>
+    </aside>
+    <main class="admin-main">
+      <header class="admin-header">
+        <div>
+          <p class="admin-eyebrow">CENTRO MUNICIPAL DE PROTEÇÃO DOS ANIMAIS</p>
+          <h1 id="admin-page-title">Painel</h1>
+        </div>
+        <div class="admin-user">
+          <span class="admin-avatar" aria-hidden="true">C</span>
+          <span><strong id="admin-user-name">Equipe CEMPRA</strong><small id="admin-user-role">Equipe</small></span>
+          <button class="btn btn-contorno btn-pequeno" id="admin-signout" type="button">Sair</button>
+        </div>
+      </header>
+      <p class="admin-notice" id="admin-notice" role="status" hidden></p>
+      <section id="admin-view" aria-live="polite"></section>
+    </main>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="../js/supabaseClient.js"></script>
+  <script src="../js/admin-app.js"></script>
+</body>
+</html>

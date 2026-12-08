@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Acesso da equipe | CEMPRA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/components.css">
+</head>
+<body class="admin-login-page">
+  <main class="admin-login-card">
+    <a class="admin-login-brand" href="../index.html">
+      <img src="../assets/Logo CEMPRA com Animais e Emblemas Municipais.png" alt="">
+      <span><strong>CEMPRA</strong><small>Área exclusiva da equipe</small></span>
+    </a>
+    <h1>Entrar no painel</h1>
+    <p>Acesso restrito a usuários autorizados.</p>
+    <div class="admin-notice" id="login-notice" role="alert" hidden></div>
+    <form class="form admin-login-form" id="admin-login-form">
+      <div class="campo">
+        <label for="login-email">E-mail institucional</label>
+        <input id="login-email" type="email" autocomplete="username" required>
+      </div>
+      <div class="campo">
+        <label for="login-password">Senha</label>
+        <input id="login-password" type="password" autocomplete="current-password" required>
+      </div>
+      <button class="btn btn-bloco" type="submit">Entrar com segurança</button>
+    </form>
+    <a class="admin-login-back" href="../index.html">Voltar ao site público</a>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="../js/supabaseClient.js"></script>
+  <script src="../js/admin-login.js"></script>
+</body>
+</html>
